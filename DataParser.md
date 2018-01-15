@@ -8,3 +8,7 @@ Namespace: Parser
 
 `public static class DataParser {}`
 
+## Méthodes
+
+
+
