@@ -9,4 +9,4 @@ Aucun *.dll de ce paquet n'a encore été crée mais il sera bientôt disponible
 ## Documentation
 
 * _[[DataParser|DataParser]]_ class, 
-* _[[ParseData|ParseData]]_ class
+* _[[ParseData|ParseData]]_ struct.
