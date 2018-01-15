@@ -4,6 +4,6 @@ _DataParser_ est la classe central de ce paquets, elle sert a transformer des va
 
 ## Comportement
 
-`namespace Parser
+`namespace Parser \n
 public static class DataParser {}`
 
