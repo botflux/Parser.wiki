@@ -6,11 +6,11 @@ _ParsedData_ est une structure servant à représenter une variable et un nom po
 
 Cette structure comporte deux propriété:
 * Name: _string_ représentant le nom de la variable
-* Value: _string_ représentant la valeur de variable
+* Value: _object_ représentant la valeur de variable
 
 ## Méthodes
 
     // Constructeur de la structure ParsedData
     // name: représente le nom de la variable
     // value: représente la valeur de la variable
-    public ParsedData (string name, string value);
+    public ParsedData (string name, object value);
