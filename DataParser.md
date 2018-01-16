@@ -17,7 +17,7 @@ Utilisation de cette classe est très simple, pour pouvoir formater une variable
 
     // Retourne la chaîne formatée,
     // name: le nom de la variable, value: sa valeur
-    public static string Parse (string name, string value);
+    public static string Parse (string name, object value);
 
     // Retourne la chaîne formatée,
     // data: représentela variable avec une instance de ParseData
