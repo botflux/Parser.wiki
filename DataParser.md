@@ -33,3 +33,10 @@ Utilisation de cette classe est très simple, pour pouvoir formater une variable
 
 ### Decode
 
+    // Retourne une instance de la structure ParseData
+    // parsedData: la chaîne de caractères formattés
+    // public static ParseData Decode (string parsedData);
+    
+    // Retourne une liste d'instance de la structure ParseData
+    // parsedData: la chaîne de caractère formattés
+    public static List<ParsedData> DecodeArray (string parsedData);
