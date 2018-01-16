@@ -4,11 +4,16 @@ _DataParser_ est la classe central de ce paquets, elle sert a transformer des va
 
 ## Comportement
 
-Namespace: Parser
+    Namespace Parser;
+    public static class DataParser {}
 
-`public static class DataParser {}`
+## Fonctionnement de la classe:
 
-## Méthodes
+### Parse
+
+Utilisation de cette classe est très simple, pour pouvoir formater une variable, on va utiliser les méthodes _Parse()_, il existe plusieurs surcharge de cette méthode.
 
 
+    public static string Parse (string name, string value);
 
+### Decode
