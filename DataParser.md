@@ -9,9 +9,11 @@ _DataParser_ est la classe central de ce paquets, elle sert a transformer des va
 
 ## Fonctionnement de la classe:
 
+Utilisation de cette classe est très simple, pour pouvoir formater une variable, on va utiliser les méthodes _Parse()_, il existe plusieurs surcharge de cette méthode. Pour restituer les variables depuis leurs forme formaté, on utilise _Decode()_ ou _DecodeArray()_
+
 ### Parse
 
-Utilisation de cette classe est très simple, pour pouvoir formater une variable, on va utiliser les méthodes _Parse()_, il existe plusieurs surcharge de cette méthode.
+
 
     // Retourne la chaîne formatée,
     // name: le nom de la variable, value: sa valeur
@@ -30,3 +32,4 @@ Utilisation de cette classe est très simple, pour pouvoir formater une variable
     public static string Parse (List<ParseData> list);
 
 ### Decode
+
