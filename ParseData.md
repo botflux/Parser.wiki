@@ -2,6 +2,11 @@
 
 _ParsedData_ est une structure servant à représenter une variable et un nom pour cette variable comme un dictionnaire ou un tableau associatif. 
 
+## Définition
+
+    namespace Parser;    
+    public struct ParseData {}
+
 ## Propriétés
 
 Cette structure comporte deux propriété:
