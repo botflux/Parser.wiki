@@ -8,5 +8,5 @@ Aucun *.dll de ce paquet n'a encore été crée mais il sera bientôt disponible
 
 ## Documentation
 
-* _[[DataParser|DataParser]]_ class, 
-* _[[ParseData|ParseData]]_ struct.
+* _[[FrameParser|FrameParser]]_ class, 
+* _[[DataWrapper|DataWrapper]]_ struct.
