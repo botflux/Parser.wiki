@@ -1,0 +1,40 @@
+# _FrameParser_ class
+
+_FrameParser_ est la classe central de ce paquets, elle sert a transformer des valeurs en trame et inversement.
+
+## Définition
+
+    namespace Parser;
+    public static class FrameParser {}
+
+## Fonctionnement de la classe:
+
+Utilisation de cette classe est très simple, pour pouvoir formater une variable, on va utiliser les méthodes _Encode()_, il existe plusieurs surcharge de cette méthode. Pour restituer les variables depuis leurs forme formaté, on utilise _Decode()_ ou _DecodeArray()_
+
+### Parse
+
+    // Retourne la chaîne formatée,
+    // name: le nom de la variable, value: sa valeur
+    public static string Encode (string name, object value);
+
+    // Retourne la chaîne formatée,
+    // data: représentela variable avec une instance de ParseData
+    public static string Encode (DataWrapper data);
+
+    // Retourne la chaîne formatée,
+    // array: toutes les variables à formaté sous forme d'un tableau de ParseData
+    public static string Encode (DataWrapper[] array);
+
+    // Retourne la chaîne formatée,
+    // list: toutes les variables à formaté sous forme d'une liste de ParseData
+    public static string Encode (List<DataWrapper> list);
+
+### Decode
+
+    // Retourne une instance de la structure ParseData
+    // parsedData: la chaîne de caractères formattés
+    // public static DataWrapperDecode (string parsedData);
+    
+    // Retourne une liste d'instance de la structure ParseData
+    // parsedData: la chaîne de caractère formattés
+    public static List<DataWrapper> DecodeArray (string parsedData);
