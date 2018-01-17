@@ -11,7 +11,7 @@ _FrameParser_ est la classe central de ce paquets, elle sert a transformer des v
 
 Utilisation de cette classe est très simple, pour pouvoir formater une variable, on va utiliser les méthodes _Encode()_, il existe plusieurs surcharge de cette méthode. Pour restituer les variables depuis leurs forme formaté, on utilise _Decode()_ ou _DecodeArray()_
 
-### Parse
+### Encode
 
     // Retourne la chaîne formatée,
     // name: le nom de la variable, value: sa valeur
