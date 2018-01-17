@@ -1,11 +1,11 @@
-# _ParseData_ struct
+# _DataWrapper_ struct
 
-_ParsedData_ est une structure servant à représenter une variable et un nom pour cette variable comme un dictionnaire ou un tableau associatif. 
+_DataWrapper_ est une structure servant à représenter une variable et un nom pour cette variable comme un dictionnaire ou un tableau associatif. 
 
 ## Définition
 
     namespace Parser;    
-    public struct ParseData {}
+    public struct DataWrapper {}
 
 ## Propriétés
 
@@ -18,4 +18,4 @@ Cette structure comporte deux propriété:
     // Constructeur de la structure ParsedData
     // name: représente le nom de la variable
     // value: représente la valeur de la variable
-    public ParsedData (string name, object value);
+    public DataWrapper (string name, object value);
