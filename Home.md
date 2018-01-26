@@ -4,7 +4,7 @@ Le paquet Parser embarque un utilitaire servant à transformer des couples nom/v
 
 ## Installation
 
-Le fichier .dll se trouve sous ParserLibrary/bin//Debug/ParserLibrary.dll
+Le fichier .dll se trouve sous ParserLibrary/bin/Debug/ParserLibrary.dll
 
 ## Documentation
 
