@@ -4,7 +4,7 @@ Le paquet Parser embarque un utilitaire servant à transformer des couples nom/v
 
 ## Installation
 
-Aucun *.dll de ce paquet n'a encore été crée mais il sera bientôt disponible, cependant un simple glisser-déposer du fichier Parser/Parser/DataParser.cs dans le dossier courant de votre projet suffit pour inclure cette bibliothèque.
+Le fichier .dll se trouve sous ParserLibrary/bin/ParserLibrary.dll
 
 ## Documentation
 
