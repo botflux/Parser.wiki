@@ -1,6 +1,6 @@
-# _DataWrapper_ struct
+# _DataWrapper_ class
 
-_DataWrapper_ est une structure servant à représenter une variable et un nom pour cette variable comme un dictionnaire ou un tableau associatif. 
+_DataWrapper_ est une classe servant à représenter une variable et un nom pour cette variable comme un dictionnaire ou un tableau associatif. 
 
 ## Définition
 
