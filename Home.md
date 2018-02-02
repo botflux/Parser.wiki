@@ -9,4 +9,5 @@ Le fichier .dll se trouve sous ParserLibrary/bin/Debug/ParserLibrary.dll
 ## Documentation
 
 * _[[FrameParser|FrameParser]]_ class, 
-* _[[DataWrapper|DataWrapper]]_ struct.
+* _[[DataWrapper|DataWrapper]]_ class.
+* _[[IParsable|IParsable]]_ interface.
