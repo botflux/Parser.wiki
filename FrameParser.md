@@ -4,7 +4,7 @@ _FrameParser_ est la classe central de ce paquets, elle sert a transformer des v
 
 ## Définition
 
-    namespace Parser;
+    namespace VPackage.Parser;
     public static class FrameParser {}
 
 ## Fonctionnement de la classe:
@@ -33,8 +33,15 @@ Utilisation de cette classe est très simple, pour pouvoir formater une variable
 
     // Retourne une instance de la structure ParseData
     // parsedData: la chaîne de caractères formattés
-    // public static DataWrapperDecode (string parsedData);
+    public static DataWrapperDecode (string parsedData);
     
     // Retourne une liste d'instance de la structure ParseData
     // parsedData: la chaîne de caractère formattés
     public static List<DataWrapper> DecodeArray (string parsedData);
+
+### Merge
+
+    // Ressemble deux chaînes de caractères déjà encodées
+    // s0: la première chaîne de caractère
+    // s1: la seconde chaîne de caractère
+    public static string Merge (string s0, string s1);
