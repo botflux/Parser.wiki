@@ -4,8 +4,8 @@ _DataWrapper_ est une classe servant à représenter une variable et un nom pour
 
 ## Définition
 
-    namespace Parser;    
-    public struct DataWrapper {}
+    namespace VPackage.Parser;    
+    public class DataWrapper {}
 
 ## Propriétés
 
