@@ -5,4 +5,4 @@
 
 ## Méthode
 
-    string Merge (string s0, string s1);
+    string Encode ();
