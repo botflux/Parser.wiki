@@ -7,6 +7,12 @@ _FrameParser_ est la classe central de ce paquets, elle sert a transformer des v
     namespace VPackage.Parser;
     public static class FrameParser {}
 
+## Propriété
+    // Renseigne le symbole utilisé entre le nom et la valeur
+    public static char NameValueSeparatore = '=';
+    // Renseigne le symbole utilisé entre les trames
+    public static char FrameSeparator = ';';
+
 ## Fonctionnement de la classe:
 
 Utilisation de cette classe est très simple, pour pouvoir formater une variable, on va utiliser les méthodes _Encode()_, il existe plusieurs surcharge de cette méthode. Pour restituer les variables depuis leurs forme formaté, on utilise _Decode()_ ou _DecodeArray()_
