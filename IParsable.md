@@ -1,4 +1,4 @@
-# IParsable
+# _IParsable_ interface
 
     namespace VPackage.Parser;
     public interface IParsable {}
