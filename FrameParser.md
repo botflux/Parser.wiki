@@ -41,7 +41,7 @@ Utilisation de cette classe est très simple, pour pouvoir formater une variable
 
 ### Merge
 
-    // Ressemble deux chaînes de caractères déjà encodées
+    // Ressemble deux chaînes de caractères déjà encodée
     // s0: la première chaîne de caractère
     // s1: la seconde chaîne de caractère
     public static string Merge (string s0, string s1);
